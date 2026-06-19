@@ -64,4 +64,4 @@ CREATE TABLE books (
 
 ## Author
 
-**Deekshitha Lingala**
+**Lingala Deekshitha**
